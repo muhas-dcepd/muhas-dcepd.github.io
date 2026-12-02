@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "source": "Project 75 API",
-  "source_at": "2026-12-01T21:09:50+00:00",
-  "api_refreshed_at": "2026-12-01T21:09:50+00:00",
+  "source_at": "2026-12-02T16:46:13+00:00",
+  "api_refreshed_at": "2026-12-02T16:46:13+00:00",
   "count": 88,
   "courses": [
     {
@@ -1895,11 +1895,19 @@
       "target_audience": "This course is suitable for: Physicians Cardiologists Sports medicine physicians Internal medicine specialists Emergency medicine physicians Family medicine physicians",
       "learning_outcomes": ". At completion of this course, participants will be able to: Perform cardiovascular screening of athletes using contemporary guidelines. Understand the cardiovascular adaptations to exercise and differentiate physiological athlete’s heart from pathological conditions. Perform and interpret cardiovascular diagnostic procedures relevant to sports cardiology. Evaluate symptomatic athletes presenting with chest pain, syncope, palpitations, or exercise intolerance. Correctly interpret athlete-specific ECG/ECHO findings. Identify cardiovascular conditions associated with sudden cardiac death in athletes. Make appropriate recommendations regarding sports participation and return-to-play. Participate effectively in multidisciplinary athlete care. Apply evidence-based principles in sports cardiology practice.",
       "certificate_awarded": "Participants who successfully complete the course will receive a certificate of successful completion and CPD credits.",
-      "date_next_offered": "",
+      "date_next_offered": "14-01-2027",
       "category": "Other courses",
       "tags": [],
-      "open_runs": [],
-      "apply_url": ""
+      "open_runs": [
+        {
+          "run_id": "203-1",
+          "start": "14-01-2027",
+          "end": "14-04-2027",
+          "application_close": "13-01-2027",
+          "apply_url": "https://utafiti.muhas.ac.tz/surveys/?s=RCJLANHXKKMKXC7W&applied_course_id=203&applied_run_id=203-1&course_requires_cv=0&course_requires_certificate=0"
+        }
+      ],
+      "apply_url": "https://utafiti.muhas.ac.tz/surveys/?s=RCJLANHXKKMKXC7W&applied_course_id=203&applied_run_id=203-1&course_requires_cv=0&course_requires_certificate=0"
     },
     {
       "id": "125",
