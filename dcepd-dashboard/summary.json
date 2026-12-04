@@ -2,12 +2,12 @@
   "metadata": {
     "schema_version": 2,
     "source": "Project 75 and Project 79 APIs",
-    "source_at": "2026-12-04T02:54:58+00:00",
+    "source_at": "2026-12-04T09:47:09+00:00",
     "as_of": "2026-12-04",
     "registered_courses": 199,
     "listed_courses": 88,
-    "application_records": 1401,
-    "application_attempt_records": 1725,
+    "application_records": 1404,
+    "application_attempt_records": 1728,
     "excluded_application_attempts": 324,
     "notes": "Application records are valid operational applications. Pre-8-Oct-2026 history is preserved; later records require a completed survey and valid course/run linkage. Partial or invalid attempts are excluded. Attendance is recorded attendances, not unique people or completion. Missing counts stay unknown. Application cells below 5 are withheld; geography covers the whole valid snapshot."
   },
@@ -3645,24 +3645,24 @@
       "fy": "2026/27",
       "quarter": "Q4",
       "state": "Future-dated",
-      "sessions": 2,
+      "sessions": 1,
       "attendance": 0,
       "reported": 0,
-      "unknown": 2
+      "unknown": 1
     },
     {
       "course_id": "55",
       "course": "Introductory Course in Palliative care",
       "school": "School of Clinical Medicine",
       "department": "Clinical Oncology",
-      "year": "2027",
-      "fy": "2027/28",
-      "quarter": "Q1",
-      "state": "Future-dated",
-      "sessions": 1,
+      "year": "Unknown",
+      "fy": "Unknown",
+      "quarter": "Unknown",
+      "state": "Recorded",
+      "sessions": 2,
       "attendance": 0,
       "reported": 0,
-      "unknown": 1
+      "unknown": 2
     },
     {
       "course_id": "56",
@@ -5513,6 +5513,20 @@
       "unknown": 0
     },
     {
+      "course_id": "180",
+      "course": "Ìntroduction to R for Data Analysis",
+      "school": "Directorate of Research, Publications and Innovation",
+      "department": "DRPI",
+      "year": "2027",
+      "fy": "2026/27",
+      "quarter": "Q3",
+      "state": "Future-dated",
+      "sessions": 1,
+      "attendance": 0,
+      "reported": 0,
+      "unknown": 1
+    },
+    {
       "course_id": "190",
       "course": "Introduction to Implementation Science in Health",
       "school": "School of Public Health and Social Sciences",
@@ -6681,7 +6695,7 @@
       "year": "2026",
       "fy": "2026/27",
       "quarter": "Q2",
-      "applications": 93,
+      "applications": 96,
       "withheld": false
     },
     {
@@ -6864,7 +6878,7 @@
   "geography": [
     {
       "location": "Dar es Salaam",
-      "applications": 688
+      "applications": 689
     },
     {
       "location": "Dodoma",
@@ -6971,12 +6985,16 @@
       "applications": 8
     },
     {
-      "location": "Other small groups (combined)",
-      "applications": 6
-    },
-    {
       "location": "Tabora",
       "applications": 5
+    },
+    {
+      "location": "Songwe",
+      "applications": 5
+    },
+    {
+      "location": "Other small groups (combined)",
+      "applications": null
     }
   ],
   "countries": [

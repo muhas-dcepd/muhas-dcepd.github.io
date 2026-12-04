@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "source": "Project 75 API",
-  "source_at": "2026-12-04T02:54:58+00:00",
-  "api_refreshed_at": "2026-12-04T02:54:58+00:00",
+  "source_at": "2026-12-04T09:47:09+00:00",
+  "api_refreshed_at": "2026-12-04T09:47:09+00:00",
   "count": 88,
   "courses": [
     {
@@ -1356,7 +1356,7 @@
       "target_audience": "",
       "learning_outcomes": "",
       "certificate_awarded": "",
-      "date_next_offered": "",
+      "date_next_offered": "25-01-2027",
       "category": "Digital Health, Data Science & Informatics",
       "tags": [
         "R programming",
