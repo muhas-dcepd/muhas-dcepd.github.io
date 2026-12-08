@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "source": "Project 75 API",
-  "source_at": "2026-12-07T12:09:40+00:00",
-  "api_refreshed_at": "2026-12-07T12:09:40+00:00",
+  "source_at": "2026-12-08T01:54:58+00:00",
+  "api_refreshed_at": "2026-12-08T01:54:58+00:00",
   "count": 88,
   "courses": [
     {
@@ -1207,29 +1207,6 @@
       "apply_url": ""
     },
     {
-      "id": "70",
-      "title": "Introduction Course in Palliative Care For in-Service Health Care Professionals (ICPC)",
-      "source_title": "Introduction Course in Palliative Care For in-Service Health Care Professionals (ICPC)",
-      "code": "DCEPD/SCM/070/2025",
-      "school": "School of Clinical Medicine",
-      "department": "Clinical Oncology",
-      "fee_tzs": "",
-      "cpd_points": "",
-      "summary": "",
-      "duration": "",
-      "delivery_mode": "",
-      "target_audience": "",
-      "learning_outcomes": "",
-      "certificate_awarded": "",
-      "date_next_offered": "",
-      "category": "Clinical Care & Diagnostics",
-      "tags": [
-        "palliative care"
-      ],
-      "open_runs": [],
-      "apply_url": ""
-    },
-    {
       "id": "142",
       "title": "INTRODUCTION TO GENE AND CELL THERAPY FOR EDUCATORS",
       "source_title": "INTRODUCTION TO GENE AND CELL THERAPY FOR EDUCATORS",
@@ -1630,6 +1607,35 @@
       ],
       "open_runs": [],
       "apply_url": ""
+    },
+    {
+      "id": "70",
+      "title": "Palliative Care for for Health and Social Welfare Professionals",
+      "source_title": "Palliative Care for for Health and Social Welfare Professionals",
+      "code": "DCEPD/SCM/070/2025",
+      "school": "School of Clinical Medicine",
+      "department": "Clinical Oncology",
+      "fee_tzs": "",
+      "cpd_points": "",
+      "summary": "",
+      "duration": "",
+      "delivery_mode": "",
+      "target_audience": "",
+      "learning_outcomes": "",
+      "certificate_awarded": "",
+      "date_next_offered": "05-04-2027",
+      "category": "Other courses",
+      "tags": [],
+      "open_runs": [
+        {
+          "run_id": "70-2",
+          "start": "05-04-2027",
+          "end": "16-04-2027",
+          "application_close": "02-04-2027",
+          "apply_url": "https://utafiti.muhas.ac.tz/surveys/?s=RCJLANHXKKMKXC7W&applied_course_id=70&applied_run_id=70-2&course_requires_cv=0&course_requires_certificate=0"
+        }
+      ],
+      "apply_url": "https://utafiti.muhas.ac.tz/surveys/?s=RCJLANHXKKMKXC7W&applied_course_id=70&applied_run_id=70-2&course_requires_cv=0&course_requires_certificate=0"
     },
     {
       "id": "111",
