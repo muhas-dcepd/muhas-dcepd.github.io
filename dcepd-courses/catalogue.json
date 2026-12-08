@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "source": "Project 75 API",
-  "source_at": "2026-12-08T01:54:58+00:00",
-  "api_refreshed_at": "2026-12-08T01:54:58+00:00",
+  "source_at": "2026-12-08T12:37:07+00:00",
+  "api_refreshed_at": "2026-12-08T12:37:07+00:00",
   "count": 88,
   "courses": [
     {
@@ -939,11 +939,19 @@
       "target_audience": "Participants for this course shall be any individual with at least a diploma level of education in a health related field and who is interested in substance use and addiction. Participants from training institutions shall be accepted to participate in the course. Healthcare providersworking in medication-assisted treatments (MAT) Clinics, sober houses and freelancers are highly encouraged to participate in the course.",
       "learning_outcomes": ". Upon completing the course, trainees will nderstand the scientific basis for assessing and treating substance misuse and dependence from a psychological perspective. valuate different psychological therapies, xamine the philosophy of therapeutic communities, and xplore relapse prevention and contingency management, while also developing skills like teamwork, essay writing, and time management.",
       "certificate_awarded": "Participants will be awarded a certificate of completion from MUHAS.",
-      "date_next_offered": "",
+      "date_next_offered": "29-03-2027",
       "category": "Other courses",
       "tags": [],
-      "open_runs": [],
-      "apply_url": ""
+      "open_runs": [
+        {
+          "run_id": "156-1",
+          "start": "29-03-2027",
+          "end": "02-04-2027",
+          "application_close": "20-03-2027",
+          "apply_url": "https://utafiti.muhas.ac.tz/surveys/?s=RCJLANHXKKMKXC7W&applied_course_id=156&applied_run_id=156-1&course_requires_cv=0&course_requires_certificate=0"
+        }
+      ],
+      "apply_url": "https://utafiti.muhas.ac.tz/surveys/?s=RCJLANHXKKMKXC7W&applied_course_id=156&applied_run_id=156-1&course_requires_cv=0&course_requires_certificate=0"
     },
     {
       "id": "103",

@@ -2,12 +2,12 @@
   "metadata": {
     "schema_version": 2,
     "source": "Project 75 and Project 79 APIs",
-    "source_at": "2026-12-08T01:54:58+00:00",
+    "source_at": "2026-12-08T12:37:07+00:00",
     "as_of": "2026-12-08",
     "registered_courses": 199,
     "listed_courses": 88,
-    "application_records": 1406,
-    "application_attempt_records": 1732,
+    "application_records": 1407,
+    "application_attempt_records": 1733,
     "excluded_application_attempts": 326,
     "notes": "Application records are valid operational applications. Pre-8-Oct-2026 history is preserved; later records require a completed survey and valid course/run linkage. Partial or invalid attempts are excluded. Attendance is recorded attendances, not unique people or completion. Missing counts stay unknown. Application cells below 5 are withheld; geography covers the whole valid snapshot."
   },
@@ -2629,6 +2629,20 @@
       "unknown": 0
     },
     {
+      "course_id": "27",
+      "course": "Teaching Methodology for Education and Health care Pofessionals",
+      "school": "School of Nursing",
+      "department": "Clinical Nursing",
+      "year": "2026",
+      "fy": "2026/27",
+      "quarter": "Q2",
+      "state": "Recorded",
+      "sessions": 1,
+      "attendance": 13,
+      "reported": 1,
+      "unknown": 0
+    },
+    {
       "course_id": "28",
       "course": "Clinical Teaching and Simulation Lab Tech",
       "school": "School of Nursing",
@@ -3074,6 +3088,20 @@
       "sessions": 2,
       "attendance": 5,
       "reported": 2,
+      "unknown": 0
+    },
+    {
+      "course_id": "36",
+      "course": "Basic Mortuary Technicians",
+      "school": "School of Medicine",
+      "department": "Anatomy",
+      "year": "2026",
+      "fy": "2026/27",
+      "quarter": "Q2",
+      "state": "Recorded",
+      "sessions": 1,
+      "attendance": 3,
+      "reported": 1,
       "unknown": 0
     },
     {
@@ -4976,9 +5004,9 @@
       "quarter": "Q2",
       "state": "Recorded",
       "sessions": 1,
-      "attendance": 0,
-      "reported": 0,
-      "unknown": 1
+      "attendance": 24,
+      "reported": 1,
+      "unknown": 0
     },
     {
       "course_id": "119",
@@ -5443,6 +5471,20 @@
       "unknown": 1
     },
     {
+      "course_id": "156",
+      "course": "FUNDAMENTALS OF PSYCHOSOCIAL INTERVENTIONS FOR SUBSTANCE USE DISORDERS",
+      "school": "School of Nursing",
+      "department": "Clinical Nursing",
+      "year": "2027",
+      "fy": "2026/27",
+      "quarter": "Q3",
+      "state": "Future-dated",
+      "sessions": 1,
+      "attendance": 0,
+      "reported": 0,
+      "unknown": 1
+    },
+    {
       "course_id": "161",
       "course": "Production of Personal Care and Household Products",
       "school": "School of Pharmacy",
@@ -5508,9 +5550,9 @@
       "quarter": "Q2",
       "state": "Recorded",
       "sessions": 1,
-      "attendance": 0,
-      "reported": 0,
-      "unknown": 1
+      "attendance": 17,
+      "reported": 1,
+      "unknown": 0
     },
     {
       "course_id": "180",
@@ -6885,7 +6927,7 @@
       "year": "2026",
       "fy": "2026/27",
       "quarter": "Q2",
-      "applications": 11,
+      "applications": 12,
       "withheld": false
     }
   ],
@@ -6979,11 +7021,11 @@
       "applications": 11
     },
     {
-      "location": "Unknown",
-      "applications": 9
+      "location": "Mjini Magharibi",
+      "applications": 10
     },
     {
-      "location": "Mjini Magharibi",
+      "location": "Unknown",
       "applications": 9
     },
     {
