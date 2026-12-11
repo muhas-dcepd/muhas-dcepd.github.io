@@ -2,13 +2,13 @@
   "metadata": {
     "schema_version": 2,
     "source": "Project 75 and Project 79 APIs",
-    "source_at": "2026-12-10T11:15:29+00:00",
-    "as_of": "2026-12-10",
+    "source_at": "2026-12-11T04:26:54+00:00",
+    "as_of": "2026-12-11",
     "registered_courses": 199,
     "listed_courses": 88,
-    "application_records": 1410,
-    "application_attempt_records": 1744,
-    "excluded_application_attempts": 334,
+    "application_records": 1413,
+    "application_attempt_records": 1750,
+    "excluded_application_attempts": 337,
     "notes": "Application records are valid operational applications. Pre-8-Oct-2026 history is preserved; later records require a completed survey and valid course/run linkage. Partial or invalid attempts are excluded. Attendance is recorded attendances, not unique people or completion. Missing counts stay unknown. Application cells below 5 are withheld; geography covers the whole valid snapshot."
   },
   "courses": [
@@ -422,7 +422,7 @@
     },
     {
       "id": "52",
-      "course": "Advanced Emergence and Critical Care",
+      "course": "ADVANCED EMERGENCY AND CRITICAL CARE - AECC",
       "code": "DCEPD/SOM/052/2020",
       "school": "School of Medicine",
       "department": "Emergency Medicine",
@@ -1598,10 +1598,10 @@
     },
     {
       "id": "211",
-      "course": "Quality Assurance and Quality Control Of Herbal Products",
+      "course": "DESIGNING MIXED METHODS RESEARCH IN HEALTH  SCIENCES",
       "code": "",
-      "school": "Institute of Traditional Medicine",
-      "department": "ITM",
+      "school": "School of Nursing",
+      "department": "Nursing Management",
       "listed": false
     }
   ],
@@ -3344,7 +3344,7 @@
     },
     {
       "course_id": "52",
-      "course": "Advanced Emergence and Critical Care",
+      "course": "ADVANCED EMERGENCY AND CRITICAL CARE - AECC",
       "school": "School of Medicine",
       "department": "Emergency Medicine",
       "year": "2022",
@@ -3358,7 +3358,7 @@
     },
     {
       "course_id": "52",
-      "course": "Advanced Emergence and Critical Care",
+      "course": "ADVANCED EMERGENCY AND CRITICAL CARE - AECC",
       "school": "School of Medicine",
       "department": "Emergency Medicine",
       "year": "2023",
@@ -3372,7 +3372,7 @@
     },
     {
       "course_id": "52",
-      "course": "Advanced Emergence and Critical Care",
+      "course": "ADVANCED EMERGENCY AND CRITICAL CARE - AECC",
       "school": "School of Medicine",
       "department": "Emergency Medicine",
       "year": "2023",
@@ -3386,7 +3386,7 @@
     },
     {
       "course_id": "52",
-      "course": "Advanced Emergence and Critical Care",
+      "course": "ADVANCED EMERGENCY AND CRITICAL CARE - AECC",
       "school": "School of Medicine",
       "department": "Emergency Medicine",
       "year": "2024",
@@ -6603,7 +6603,7 @@
     },
     {
       "course_id": "52",
-      "course": "Advanced Emergence and Critical Care",
+      "course": "ADVANCED EMERGENCY AND CRITICAL CARE - AECC",
       "school": "School of Medicine",
       "department": "Emergency Medicine",
       "year": "2026",
@@ -6807,7 +6807,7 @@
       "year": "2026",
       "fy": "2026/27",
       "quarter": "Q2",
-      "applications": 98,
+      "applications": 99,
       "withheld": false
     },
     {
@@ -6906,7 +6906,7 @@
       "year": "2026",
       "fy": "2026/27",
       "quarter": "Q2",
-      "applications": 35,
+      "applications": 36,
       "withheld": false
     },
     {
@@ -6990,7 +6990,7 @@
   "geography": [
     {
       "location": "Dar es Salaam",
-      "applications": 691
+      "applications": 692
     },
     {
       "location": "Dodoma",
@@ -7014,7 +7014,7 @@
     },
     {
       "location": "Mbeya",
-      "applications": 35
+      "applications": 36
     },
     {
       "location": "Pwani",
@@ -7025,12 +7025,12 @@
       "applications": 32
     },
     {
-      "location": "Kilimanjaro",
+      "location": "Tanga",
       "applications": 31
     },
     {
-      "location": "Tanga",
-      "applications": 30
+      "location": "Kilimanjaro",
+      "applications": 31
     },
     {
       "location": "Ruvuma",
