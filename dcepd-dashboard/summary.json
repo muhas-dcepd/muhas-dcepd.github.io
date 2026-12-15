@@ -2,13 +2,13 @@
   "metadata": {
     "schema_version": 2,
     "source": "Project 75 and Project 79 APIs",
-    "source_at": "2026-12-15T02:50:13+00:00",
+    "source_at": "2026-12-15T22:14:31+00:00",
     "as_of": "2026-12-15",
     "registered_courses": 199,
     "listed_courses": 88,
-    "application_records": 1420,
-    "application_attempt_records": 1768,
-    "excluded_application_attempts": 348,
+    "application_records": 1431,
+    "application_attempt_records": 1782,
+    "excluded_application_attempts": 351,
     "notes": "Application records are valid operational applications. Pre-8-Oct-2026 history is preserved; later records require a completed survey and valid course/run linkage. Partial or invalid attempts are excluded. Attendance is recorded attendances, not unique people or completion. Missing counts stay unknown. Application cells below 5 are withheld; geography covers the whole valid snapshot."
   },
   "courses": [
@@ -6807,7 +6807,7 @@
       "year": "2026",
       "fy": "2026/27",
       "quarter": "Q2",
-      "applications": 99,
+      "applications": 100,
       "withheld": false
     },
     {
@@ -6884,7 +6884,7 @@
       "year": "2026",
       "fy": "2026/27",
       "quarter": "Q2",
-      "applications": 82,
+      "applications": 84,
       "withheld": false
     },
     {
@@ -6906,7 +6906,7 @@
       "year": "2026",
       "fy": "2026/27",
       "quarter": "Q2",
-      "applications": 37,
+      "applications": 38,
       "withheld": false
     },
     {
@@ -6983,7 +6983,7 @@
       "year": "2026",
       "fy": "2026/27",
       "quarter": "Q2",
-      "applications": 13,
+      "applications": 15,
       "withheld": false
     },
     {
@@ -6996,12 +6996,23 @@
       "quarter": "Q2",
       "applications": 6,
       "withheld": false
+    },
+    {
+      "course_id": "180",
+      "course": "Ìntroduction to R for Data Analysis",
+      "school": "School of Pharmacy",
+      "department": "Pharmaceutical Microbiology",
+      "year": "2026",
+      "fy": "2026/27",
+      "quarter": "Q2",
+      "applications": 5,
+      "withheld": false
     }
   ],
   "geography": [
     {
       "location": "Dar es Salaam",
-      "applications": 694
+      "applications": 704
     },
     {
       "location": "Dodoma",
