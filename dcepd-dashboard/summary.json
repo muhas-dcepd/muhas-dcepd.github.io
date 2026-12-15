@@ -2,13 +2,13 @@
   "metadata": {
     "schema_version": 2,
     "source": "Project 75 and Project 79 APIs",
-    "source_at": "2026-12-14T06:45:51+00:00",
-    "as_of": "2026-12-14",
+    "source_at": "2026-12-15T02:50:13+00:00",
+    "as_of": "2026-12-15",
     "registered_courses": 199,
     "listed_courses": 88,
-    "application_records": 1417,
-    "application_attempt_records": 1761,
-    "excluded_application_attempts": 344,
+    "application_records": 1420,
+    "application_attempt_records": 1768,
+    "excluded_application_attempts": 348,
     "notes": "Application records are valid operational applications. Pre-8-Oct-2026 history is preserved; later records require a completed survey and valid course/run linkage. Partial or invalid attempts are excluded. Attendance is recorded attendances, not unique people or completion. Missing counts stay unknown. Application cells below 5 are withheld; geography covers the whole valid snapshot."
   },
   "courses": [
@@ -5703,24 +5703,10 @@
       "fy": "2026/27",
       "quarter": "Q2",
       "state": "Recorded",
-      "sessions": 1,
+      "sessions": 2,
       "attendance": 0,
       "reported": 0,
-      "unknown": 1
-    },
-    {
-      "course_id": "206",
-      "course": "3D PRINTING IN HEALTHCARE",
-      "school": "School of Biomedical Sciences",
-      "department": "Biomedical Engineering",
-      "year": "2026",
-      "fy": "2026/27",
-      "quarter": "Q2",
-      "state": "Future-dated",
-      "sessions": 1,
-      "attendance": 0,
-      "reported": 0,
-      "unknown": 1
+      "unknown": 2
     }
   ],
   "applications": [
@@ -6920,7 +6906,7 @@
       "year": "2026",
       "fy": "2026/27",
       "quarter": "Q2",
-      "applications": 36,
+      "applications": 37,
       "withheld": false
     },
     {
@@ -7008,14 +6994,14 @@
       "year": "2026",
       "fy": "2026/27",
       "quarter": "Q2",
-      "applications": null,
-      "withheld": true
+      "applications": 6,
+      "withheld": false
     }
   ],
   "geography": [
     {
       "location": "Dar es Salaam",
-      "applications": 693
+      "applications": 694
     },
     {
       "location": "Dodoma",
@@ -7023,7 +7009,7 @@
     },
     {
       "location": "Arusha",
-      "applications": 78
+      "applications": 79
     },
     {
       "location": "Foreigner",
@@ -7078,11 +7064,11 @@
       "applications": 18
     },
     {
-      "location": "Singida",
-      "applications": 17
+      "location": "Shinyanga",
+      "applications": 18
     },
     {
-      "location": "Shinyanga",
+      "location": "Singida",
       "applications": 17
     },
     {
