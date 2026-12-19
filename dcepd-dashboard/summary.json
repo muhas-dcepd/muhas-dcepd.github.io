@@ -2,12 +2,12 @@
   "metadata": {
     "schema_version": 2,
     "source": "Project 75 and Project 79 APIs",
-    "source_at": "2026-12-19T06:48:06+00:00",
+    "source_at": "2026-12-19T12:49:16+00:00",
     "as_of": "2026-12-19",
     "registered_courses": 199,
     "listed_courses": 88,
-    "application_records": 1446,
-    "application_attempt_records": 1805,
+    "application_records": 1448,
+    "application_attempt_records": 1807,
     "excluded_application_attempts": 359,
     "notes": "Application records are valid operational applications. Pre-8-Oct-2026 history is preserved; later records require a completed survey and valid course/run linkage. Partial or invalid attempts are excluded. Attendance is recorded attendances, not unique people or completion. Missing counts stay unknown. Application cells below 5 are withheld; geography covers the whole valid snapshot."
   },
@@ -6983,7 +6983,7 @@
       "year": "2026",
       "fy": "2026/27",
       "quarter": "Q2",
-      "applications": 15,
+      "applications": 16,
       "withheld": false
     },
     {
@@ -7005,14 +7005,14 @@
       "year": "2026",
       "fy": "2026/27",
       "quarter": "Q2",
-      "applications": 10,
+      "applications": 11,
       "withheld": false
     }
   ],
   "geography": [
     {
       "location": "Dar es Salaam",
-      "applications": 717
+      "applications": 718
     },
     {
       "location": "Dodoma",
@@ -7036,7 +7036,7 @@
     },
     {
       "location": "Mbeya",
-      "applications": 36
+      "applications": 37
     },
     {
       "location": "Pwani",
