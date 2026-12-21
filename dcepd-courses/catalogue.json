@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "source": "Project 75 API",
-  "source_at": "2026-12-21T05:19:28+00:00",
-  "api_refreshed_at": "2026-12-21T05:19:28+00:00",
+  "source_at": "2026-12-21T13:13:26+00:00",
+  "api_refreshed_at": "2026-12-21T13:13:26+00:00",
   "count": 88,
   "courses": [
     {
@@ -1909,8 +1909,8 @@
       "code": "DCEPD/SCM/203/2026",
       "school": "School of Clinical Medicine",
       "department": "Internal Medicine",
-      "fee_tzs": "",
-      "cpd_points": "",
+      "fee_tzs": "5453125",
+      "cpd_points": "160",
       "summary": "1.3 Course overview Sports cardiology is an emerging subspecialty focusing on cardiovascular care of athletes and highly active individuals. Participation in sports and regular exercise is associated with substantial health benefits; however, intense exercise may unmask underlying cardiovascular disease and increase the risk of exercise-related cardiovascular events in susceptible individuals. The increasing participation in competitive sports, recreational exercise, and organized athletic activities in Tanzania and East Africa has created a growing need for healthcare professionals with competencies in sports cardiology.",
       "duration": "Three (3) months comprising: One-month online learning One-month face-to-face teaching and practical demonstrations One month supervised practical attachment and field placement",
       "delivery_mode": "Hybrid/Blended; Online; Face-to-face/In-person",
