@@ -2,12 +2,12 @@
   "metadata": {
     "schema_version": 2,
     "source": "Project 75 and Project 79 APIs",
-    "source_at": "2026-12-29T16:39:08+00:00",
+    "source_at": "2026-12-29T22:24:13+00:00",
     "as_of": "2026-12-29",
     "registered_courses": 199,
     "listed_courses": 88,
-    "application_records": 1464,
-    "application_attempt_records": 1832,
+    "application_records": 1465,
+    "application_attempt_records": 1833,
     "excluded_application_attempts": 368,
     "notes": "Application records are valid operational applications. Pre-8-Oct-2026 history is preserved; later records require a completed survey and valid course/run linkage. Partial or invalid attempts are excluded. Attendance is recorded attendances, not unique people or completion. Missing counts stay unknown. Application cells below 5 are withheld; geography covers the whole valid snapshot."
   },
@@ -7005,7 +7005,7 @@
       "year": "2026",
       "fy": "2026/27",
       "quarter": "Q2",
-      "applications": 16,
+      "applications": 17,
       "withheld": false
     },
     {
@@ -7023,7 +7023,7 @@
   "geography": [
     {
       "location": "Dar es Salaam",
-      "applications": 727
+      "applications": 728
     },
     {
       "location": "Dodoma",
