@@ -2,13 +2,13 @@
   "metadata": {
     "schema_version": 2,
     "source": "Project 75 and Project 79 APIs",
-    "source_at": "2026-12-29T08:23:03+00:00",
+    "source_at": "2026-12-29T16:39:08+00:00",
     "as_of": "2026-12-29",
     "registered_courses": 199,
     "listed_courses": 88,
-    "application_records": 1461,
-    "application_attempt_records": 1827,
-    "excluded_application_attempts": 366,
+    "application_records": 1464,
+    "application_attempt_records": 1832,
+    "excluded_application_attempts": 368,
     "notes": "Application records are valid operational applications. Pre-8-Oct-2026 history is preserved; later records require a completed survey and valid course/run linkage. Partial or invalid attempts are excluded. Attendance is recorded attendances, not unique people or completion. Missing counts stay unknown. Application cells below 5 are withheld; geography covers the whole valid snapshot."
   },
   "courses": [
@@ -6807,7 +6807,7 @@
       "year": "2026",
       "fy": "2026/27",
       "quarter": "Q2",
-      "applications": 106,
+      "applications": 107,
       "withheld": false
     },
     {
@@ -7007,12 +7007,23 @@
       "quarter": "Q2",
       "applications": 16,
       "withheld": false
+    },
+    {
+      "course_id": "156",
+      "course": "FUNDAMENTALS OF PSYCHOSOCIAL INTERVENTIONS FOR SUBSTANCE USE DISORDERS",
+      "school": "School of Nursing",
+      "department": "Clinical Nursing",
+      "year": "2026",
+      "fy": "2026/27",
+      "quarter": "Q2",
+      "applications": null,
+      "withheld": true
     }
   ],
   "geography": [
     {
       "location": "Dar es Salaam",
-      "applications": 726
+      "applications": 727
     },
     {
       "location": "Dodoma",
@@ -7031,12 +7042,12 @@
       "applications": 44
     },
     {
-      "location": "Mwanza",
-      "applications": 39
+      "location": "Mbeya",
+      "applications": 40
     },
     {
-      "location": "Mbeya",
-      "applications": 38
+      "location": "Mwanza",
+      "applications": 39
     },
     {
       "location": "Pwani",
