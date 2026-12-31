@@ -2,13 +2,13 @@
   "metadata": {
     "schema_version": 2,
     "source": "Project 75 and Project 79 APIs",
-    "source_at": "2026-12-31T03:10:40+00:00",
+    "source_at": "2026-12-31T10:44:38+00:00",
     "as_of": "2026-12-31",
     "registered_courses": 199,
     "listed_courses": 88,
     "application_records": 1468,
-    "application_attempt_records": 1838,
-    "excluded_application_attempts": 370,
+    "application_attempt_records": 1839,
+    "excluded_application_attempts": 371,
     "notes": "Application records are valid operational applications. Pre-8-Oct-2026 history is preserved; later records require a completed survey and valid course/run linkage. Partial or invalid attempts are excluded. Attendance is recorded attendances, not unique people or completion. Missing counts stay unknown. Application cells below 5 are withheld; geography covers the whole valid snapshot."
   },
   "courses": [
